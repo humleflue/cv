@@ -21,6 +21,7 @@ Source of truth for skills, languages, and work preferences beyond what is curre
 | Machine Learning | 0.5 | inventory | Aalborg University — Machine Intelligence course, time-series projects, embedded SVM in C |
 | Git | 1.0 | active | All roles |
 | Azure | 0.9 | active | Trifork (incl. Banedanmark MKS migration), Instructr |
+| Azure DevOps | 0.8 | active | Trifork — Banedanmark projects |
 | Azure OpenAI | 0.8 | active | Trifork — Corax AI LLM-features |
 | MCP server | 0.7 | active | Trifork — Corax AI |
 | Spring Boot / Quarkus (Java) | 0.9 | hidden | Trifork |
@@ -33,6 +34,7 @@ Source of truth for skills, languages, and work preferences beyond what is curre
 | n8n | 1.0 | hidden | Trifork |
 | JavaScript | 1.0 | hidden | Trifork |
 | GitHub Actions | 1.0 | active | Trifork, Instructr |
+| Test-Driven Development (TDD) | 0.8 | active | General engineering practice; not attributed to a specific role |
 | Node.js | 1.0 | hidden | |
 | SQL | 0.8 | active | Trifork (MS SQL, PostgreSQL), DJTILBUD, Instructr |
 | C (ANSI C89) | 0.6 | hidden | Aalborg University (TA, Imperative Programming) |
