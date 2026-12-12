@@ -17,13 +17,15 @@ Source of truth for skills, languages, and work preferences beyond what is curre
 | AI Harness Engineering | 1.0 | active | Trifork — Corax AI (AI agents, tool calling, RAG, guardrails, evaluation, and data/security oversight) for regulated public-sector and insurance environments |
 | AI Prototyping & PoC Delivery | 1.0 | active | Trifork — on-prem LLM productized pilots/PoCs and production-ready LLM solutions |
 | End-to-end AI Solution Deployment | 1.0 | active | Trifork — Python AI applications integrated into customer workflows and production infrastructure |
-| AI-Assisted Development (Claude Code, Cursor, AI PR-review) | 0.9 | active | Trifork — daglig praksis; AI-agenter reviewer PRs i CI/CD |
+| AI-Assisted Development (Claude Code, Cursor, AI PR-review) | 1.0 | active | Trifork — daglig praksis; AI-agenter reviewer PRs i CI/CD. CV label: `AI-Assisted Development` |
+| Bash | 1.0 | active | All engineering roles (Trifork, DJTILBUD, Instructr) |
 | Machine Learning | 0.5 | inventory | Aalborg University — Machine Intelligence course, time-series projects, embedded SVM in C |
 | Git | 1.0 | active | All roles |
 | Azure | 0.9 | active | Trifork (incl. Banedanmark MKS migration), Instructr |
 | Azure DevOps | 0.8 | active | Trifork — Banedanmark projects |
 | Azure OpenAI | 0.8 | active | Trifork — Corax AI LLM-features |
-| MCP server | 0.7 | active | Trifork — Corax AI |
+| MCP server | 0.7 | active | Trifork — Corax AI. Boosted to 0.9 for the Cloudflare application (2026-12-12) |
+| Go | 0.4 | active | Trifork — Terraform provider for Corax AI |
 | Spring Boot / Quarkus (Java) | 0.9 | hidden | Trifork |
 | Python | 0.8 | active | Trifork — building and deploying AI applications, including production LLM solutions |
 | PostgreSQL | 0.9 | active | DJTILBUD, Instructr, Trifork |
@@ -43,7 +45,7 @@ Source of truth for skills, languages, and work preferences beyond what is curre
 | Swift | 0.5 | hidden | Trifork (welding emulator) |
 | Kotlin | 0.5 | hidden | Trifork |
 | AWS | 0.5 | hidden | |
-| Kubernetes | 0.5 | hidden | CKAD certified (2023) |
+| Kubernetes | 0.5 | hidden | CKAD certified (2023); certification only, little hands-on use since (confirmed 2026-12-12) |
 | Integrations & APIs | 0.9 | active | Trifork — SAP–MongoDB Realm middleware, microservices, and customer integration data flows |
 | SaaS Configuration | 0.8 | active | Instructr and DJTILBUD — configuration of own B2B SaaS platforms |
 
@@ -58,6 +60,16 @@ Source of truth for skills, languages, and work preferences beyond what is curre
 | Cross-functional Collaboration | 1.0 | active | Trifork — customer feedback into product/research roadmaps; reusable assets, best practices and playbooks |
 | Business Value Realization | 0.9 | active | Trifork — business-outcome KPI monitoring and account expansion opportunities |
 | Workshop Facilitation | 0.6 | active | Trifork — executive-level AI strategy and adoption workshops |
+
+## Other confirmed facts
+
+Not skill rows, but usable as bullets or technologies when a JD asks for them.
+
+| Fact | Context | Confirmed |
+| --- | --- | --- |
+| PR reviewer built on Corax AI | Trifork — used internally and currently being rolled out across Trifork | 2026-12-12 |
+| Terraform provider for Corax AI, written in Go | Trifork | 2026-12-12 |
+| On-call and incident response | Trifork — Big Data platform during the Muscat, Oman assignment | 2026-12-12 |
 
 ## Languages
 
@@ -90,3 +102,6 @@ Skills the user has confirmed they lack. Never add these to the CV.
 | Public AI track record (papers, articles, talks, or analyst briefings) | 2026-11-11 |
 | Open-weight models (hands-on experience or public position) | 2026-11-11 |
 | Databricks/PySpark | 2026-11-19 |
+| GitOps (Argo CD, Flux, declarative deployment from Git) | 2026-12-12 |
+| Policy-as-code / compliance automation (OPA, Kyverno, automated policy checks in CI/CD) | 2026-12-12 |
+| LLM evals beyond the evaluation in the Corax AI harness (datasets, scoring, regression evals in CI) | 2026-12-12 |
