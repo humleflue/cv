@@ -88,7 +88,7 @@ Not skill rows, but usable as bullets or technologies when a JD asks for them.
 
 | Preference | Detail | Confirmed |
 | --- | --- | --- |
-| Location | Open to Stockholm-based work | 2026-11-07 |
+| Location | Open to Amsterdam-based work (previously Stockholm, 2026-11-07) | 2026-12-12 |
 | Travel | 30–60% travel is a strong positive; use enthusiastic wording when relevant, such as “would love to travel 30–60%” | 2026-11-07 |
 | Full-time software engineering experience | 4.5 years; may be rounded to “~5 years” in the CV | 2026-11-25 |
 
