@@ -17,7 +17,7 @@ Source of truth for skills, languages, and work preferences beyond what is curre
 | AI Harness Engineering | 1.0 | active | Trifork — Corax AI (AI agents, tool calling, RAG, guardrails, evaluation, and data/security oversight) for regulated public-sector and insurance environments |
 | AI Prototyping & PoC Delivery | 1.0 | active | Trifork — on-prem LLM productized pilots/PoCs and production-ready LLM solutions |
 | End-to-end AI Solution Deployment | 1.0 | active | Trifork — Python AI applications integrated into customer workflows and production infrastructure |
-| AI-Assisted Development (Claude Code, Cursor, AI PR-review) | 1.0 | active | Trifork — daglig praksis; AI-agenter reviewer PRs i CI/CD. CV label: `AI-Assisted Development` |
+| AI-Assisted Development (Claude Code, Cursor, AI PR-review) | 1.0 | active | Trifork — daglig praksis; AI-agenter reviewer PRs i CI/CD. CV label: `AI-Assisted Dev` (shortened so it fits the sidebar on one line) |
 | Bash | 1.0 | active | All engineering roles (Trifork, DJTILBUD, Instructr) |
 | Machine Learning | 0.5 | inventory | Aalborg University — Machine Intelligence course, time-series projects, embedded SVM in C |
 | Git | 1.0 | active | All roles |
