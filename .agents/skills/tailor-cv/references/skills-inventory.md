@@ -16,7 +16,7 @@ Source of truth for skills, languages, and work preferences beyond what is curre
 | Vercel | 0.8 | active | DJTILBUD, Instructr |
 | AI Harness Engineering | 1.0 | active | Trifork — Corax AI (AI agents, tool calling, RAG, guardrails, evaluation, and data/security oversight) for regulated public-sector and insurance environments |
 | AI Prototyping & PoC Delivery | 1.0 | active | Trifork — on-prem LLM productized pilots/PoCs and production-ready LLM solutions |
-| End-to-end AI Solution Deployment | 1.0 | active | Trifork — Python AI applications integrated into customer workflows and production infrastructure |
+| End-to-end AI Solution Deployment | 1.0 | active | Trifork — Python AI applications integrated into customer workflows and production infrastructure; production deployments at modest scale, do not claim large-scale scalability (confirmed 2026-12-12) |
 | AI-Assisted Development (Claude Code, Cursor, AI PR-review) | 1.0 | active | Trifork — daglig praksis; AI-agenter reviewer PRs i CI/CD. CV label: `AI-Assisted Dev` (shortened so it fits the sidebar on one line) |
 | Bash | 1.0 | active | All engineering roles (Trifork, DJTILBUD, Instructr) |
 | Machine Learning | 0.5 | inventory | Aalborg University — Machine Intelligence course, time-series projects, embedded SVM in C |
@@ -55,8 +55,8 @@ Source of truth for skills, languages, and work preferences beyond what is curre
 | --- | --- | --- | --- |
 | Teaching experience | 1.0 | hidden | 12 years |
 | AI Strategy & Adoption | 1.0 | active | Trifork — executive technical discovery, customer AI adoption roadmaps, maturity assessments, account technology plans, and change management for a public-sector AI product rollout to 17,000 users (in progress) |
-| Executive Communication | 1.0 | active | Trifork — VP/C-level customer advice and presentations; translates frontier research into practical guidance on building with AI |
-| Value-based Selling | 0.9 | active | Trifork — pre-sales, Corax AI/Data and bespoke software product demonstrations, business cases and ROI |
+| Executive Communication | 1.0 | active | Trifork — VP/C-level customer advice and presentations; translates frontier research into practical guidance on building with AI; advises mixed technical and non-technical audiences (confirmed 2026-12-12) |
+| Value-based Selling | 0.9 | active | Trifork — pre-sales, Corax AI/Data and bespoke software product demonstrations, business cases and ROI; owned the handover from pre-sales into delivery on the same engagements (confirmed 2026-12-12) |
 | Cross-functional Collaboration | 1.0 | active | Trifork — customer feedback into product/research roadmaps; reusable assets, best practices and playbooks |
 | Business Value Realization | 0.9 | active | Trifork — business-outcome KPI monitoring and account expansion opportunities |
 | Workshop Facilitation | 0.6 | active | Trifork — executive-level AI strategy and adoption workshops |
